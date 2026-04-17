@@ -1,0 +1,14 @@
+C:\Users\Right Solutions\source\repos\shopping system\shopping system\obj\Debug\net10.0\shopping system.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Right Solutions\source\repos\shopping system\shopping system\obj\Debug\net10.0\shopping system.AssemblyInfoInputs.cache
+C:\Users\Right Solutions\source\repos\shopping system\shopping system\obj\Debug\net10.0\shopping system.AssemblyInfo.cs
+C:\Users\Right Solutions\source\repos\shopping system\shopping system\obj\Debug\net10.0\shopping system.csproj.CoreCompileInputs.cache
+C:\Users\Right Solutions\source\repos\shopping system\shopping system\bin\Debug\net10.0\shopping system.exe
+C:\Users\Right Solutions\source\repos\shopping system\shopping system\bin\Debug\net10.0\shopping system.deps.json
+C:\Users\Right Solutions\source\repos\shopping system\shopping system\bin\Debug\net10.0\shopping system.runtimeconfig.json
+C:\Users\Right Solutions\source\repos\shopping system\shopping system\bin\Debug\net10.0\shopping system.dll
+C:\Users\Right Solutions\source\repos\shopping system\shopping system\bin\Debug\net10.0\shopping system.pdb
+C:\Users\Right Solutions\source\repos\shopping system\shopping system\obj\Debug\net10.0\shopping system.dll
+C:\Users\Right Solutions\source\repos\shopping system\shopping system\obj\Debug\net10.0\refint\shopping system.dll
+C:\Users\Right Solutions\source\repos\shopping system\shopping system\obj\Debug\net10.0\shopping system.pdb
+C:\Users\Right Solutions\source\repos\shopping system\shopping system\obj\Debug\net10.0\shopping system.genruntimeconfig.cache
+C:\Users\Right Solutions\source\repos\shopping system\shopping system\obj\Debug\net10.0\ref\shopping system.dll
